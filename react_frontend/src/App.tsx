@@ -55,6 +55,9 @@ function App() {
           <a href="https://react.dev" target="_blank" rel="noopener noreferrer">React</a> +{' '}
           Python
         </p>
+        <p style={{ marginTop: '6px', fontSize: '0.7rem', textTransform: 'none', letterSpacing: 'normal' }}>
+          © {new Date().getFullYear()} Yohannes Welday · Email: yohanneswelday777@gmail.com · Phone: +251 914 426 078
+        </p>
       </footer>
     </div>
   );
