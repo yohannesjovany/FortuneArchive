@@ -1,0 +1,55 @@
+# ── OS & IDEs ───────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# ── Large Data Files (Ignore large/sample HTML archives if required) ───────
+# data/   # Uncomment if you do not want to push the raw HTML files
+
+# ── Python Parser ──────────────────────────────────────────────────────────
+python_parser/venv/
+python_parser/__pycache__/
+python_parser/*.pyc
+python_parser/db.sqlite3
+
+# ── Laravel Backend ────────────────────────────────────────────────────────
+laravel_backend/public/data
+laravel_backend/vendor/
+laravel_backend/bootstrap/cache/*
+!laravel_backend/bootstrap/cache/.gitignore
+laravel_backend/storage/*.key
+laravel_backend/storage/framework/cache/data/*
+!laravel_backend/storage/framework/cache/data/.gitignore
+laravel_backend/storage/framework/sessions/*
+!laravel_backend/storage/framework/sessions/.gitignore
+laravel_backend/storage/framework/testing/*
+!laravel_backend/storage/framework/testing/.gitignore
+laravel_backend/storage/framework/views/*
+!laravel_backend/storage/framework/views/.gitignore
+laravel_backend/storage/logs/*
+!laravel_backend/storage/logs/.gitignore
+laravel_backend/database/database.sqlite
+
+# ── React Frontend ─────────────────────────────────────────────────────────
+react_frontend/node_modules/
+react_frontend/dist/
+react_frontend/build/
+react_frontend/*.tsbuildinfo
+react_frontend/.env.local
+react_frontend/.env.development.local
+react_frontend/.env.test.local
+react_frontend/.env.production.local
+react_frontend/npm-debug.log*
+react_frontend/yarn-debug.log*
+react_frontend/yarn-error.log*
+react_frontend/pnpm-debug.log*
